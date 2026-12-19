@@ -20,7 +20,7 @@ I'm comfortable with the full product cycle, from planning and development to te
 - 🤝 Open to: new front-end opportunities (remote or on-site)
 - 💬 Ask me about: React, JavaScript, Cypress E2E testing, TV/web app challenges
 - 📫 Reach me: moghadamamin2002@gmail.com
-- 📄 Resume: [CV](https://github.com/moghadamamin2002/CV/blob/main/CV.pdf)
+- 📄 Resume: [CV](https://github.com/moghadamamin2002/CV/blob/main/CV1..pdf)
 
 ---
 
